@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Headstop | Premium Headphones</title>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="menu">
+    <ul class="navbar">
+
+      <!-- Logo -->
+      <li class="logo">
+        <img src="/Frontend/HeadStop.logo.jpg" alt="Headstop Logo" />
+      </li>
+
+      <!-- Categories Dropdown -->
+      <li class="dropdown">
+        <label for="category-select">Categories</label>
+        <select name="categories" id="category-select">
+          <option value="">All Headphones</option>
+          <option value="wireless">Wireless Headphones</option>
+          <option value="wired">Wired Headphones</option>
+          <option value="earbuds">Earbuds</option>
+          <option value="gaming">Gaming Headsets</option>
+          <option value="noise-cancelling">Noise Cancelling</option>
+          <option value="studio">Studio Headphones</option>
+        </select>
+      </li>
+
+      <!-- Navigation Links -->
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">New Arrivals</a></li>
+
+      <!-- Search -->
+      <li class="search-box">
+        <input
+          type="text"
+          placeholder="Search headphones, brands, models"
+        />
+        <span class="search-icon">🔍</span>
+      </li>
+
+      <!-- Account & Cart -->
+      <li class="icon">👤 <span>My Account</span></li>
+      <li class="icon">🛒 <span>Cart</span></li>
+
+    </ul>
+  </nav>
+
+  <header class="hero">
+  <div class="hero-content">
+    <p class="hero-kicker">Limited Time Offer</p>
+
+    <h1 class="hero-title">
+      Grab Upto 50% Off On <br />
+      Selected Headphone
+    </h1>
+
+    <a class="hero-btn" href="#">Buy Now</a>
+  </div>
+
+  <div class="hero-image">
+    <img src="/Frontend/edited-photo (1).png" alt="headphones" />
+  </div>
+</header>
+
+<section class="filters-bar">
+  <div class="filters-left">
+    <select class="filter">
+      <option selected disabled>Headphone Type</option>
+      <option>Wireless</option>
+      <option>Wired</option>
+      <option>Earbuds</option>
+      <option>Gaming</option>
+      <option>Studio</option>
+    </select>
+
+    <select class="filter">
+      <option selected disabled>Price</option>
+      <option>Under $50</option>
+      <option>$50 - $100</option>
+      <option>$100 - $250</option>
+      <option>$250+</option>
+    </select>
+
+    <select class="filter">
+      <option selected disabled>Review</option>
+      <option>4★ & up</option>
+      <option>3★ & up</option>
+      <option>2★ & up</option>
+    </select>
+
+    <select class="filter">
+      <option selected disabled>Color</option>
+      <option>Black</option>
+      <option>White</option>
+      <option>Red</option>
+      <option>Blue</option>
+    </select>
+
+    <select class="filter">
+      <option selected disabled>Material</option>
+      <option>Leather</option>
+      <option>Foam</option>
+      <option>Plastic</option>
+      <option>Metal</option>
+    </select>
+
+    <select class="filter">
+      <option selected disabled>Offer</option>
+      <option>On Sale</option>
+      <option>Bundle</option>
+      <option>Free Shipping</option>
+    </select>
+
+    <button class="all-filters" type="button">All Filters ☰</button>
+  </div>
+
+  <div class="filters-right">
+    <select class="sort">
+      <option selected disabled>Sort by</option>
+      <option>Featured</option>
+      <option>Price: Low to High</option>
+      <option>Price: High to Low</option>
+      <option>Top Rated</option>
+      <option>Newest</option>
+    </select>
+  </div>
+</section>
+
+
+<section class="products">
+  <h2>Headphones For You!</h2>
+
+  <div class="product-grid">
+
+    <!-- CARD 1 -->
+    <div class="product-card">
+      <span class="wishlist">♡</span>
+
+      <!-- Image Slider -->
+      <div class="img-slider">
+        <button class="arrow left">‹</button>
+
+        <div class="slides">
+          <img src="Sony_headphones1.jpg" alt="Earbuds front view">
+          <img src="sony_headphones2.webp" alt="Earbuds side view">
+        </div>
+
+        <button class="arrow right">›</button>
+      </div>
+
+      <h3>WH-1000XM6 Best Wireless Noise Canceling Headphones </h3>
+      <p class="desc">Organic Cotton, fairtrade certified</p>
+      <p class="price">$89.00</p>
+
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="product-card">
+      <span class="wishlist">♡</span>
+
+      <div class="img-slider">
+        <button class="arrow left">‹</button>
+
+        <div class="slides">
+          <img src="Apple1.webp" alt="AirPods Max silver">
+          <img src="apple2.jpg" alt="AirPods Max side">
+        </div>
+
+        <button class="arrow right">›</button>
+      </div>
+
+      <h3>AirPods Max</h3>
+      <p class="desc">High-fidelity audio experience</p>
+      <p class="price">$559.00</p>
+
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="product-card">
+      <span class="wishlist">♡</span>
+
+      <div class="img-slider">
+        <button class="arrow left">‹</button>
+
+        <div class="slides">
+          <img src="bose.avif" alt="Bose headphones front">
+          <img src="/Frontend/82.webp" alt="Bose headphones folded">
+        </div>
+
+        <button class="arrow right">›</button>
+      </div>
+
+      <h3>Bose BT Headphones</h3>
+      <p class="desc">Noise cancelling, deep bass</p>
+      <p class="price">$289.00</p>
+
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+</body>
+</html>
